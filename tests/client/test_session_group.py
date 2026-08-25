@@ -319,7 +319,6 @@ async def test_client_session_group_connect_empty_server_succeeds():
     assert mock_session not in group._sessions
 
 
-
 # TODO(Marcelo): This is horrible. We should drop this test.
 @pytest.mark.anyio
 @pytest.mark.parametrize(
